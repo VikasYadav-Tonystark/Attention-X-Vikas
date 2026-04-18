@@ -1,0 +1,28 @@
+# === AttentionX Requirements ===
+# Core framework
+streamlit==1.39.0
+
+# Video / Audio processing
+moviepy==1.0.3
+imageio-ffmpeg==0.5.1
+librosa==0.10.2
+soundfile==0.12.1
+numpy==1.26.4
+scipy==1.13.1
+
+# Transcription (local, free)
+faster-whisper==1.0.3
+
+# Computer vision
+opencv-python-headless==4.10.0.84
+mediapipe==0.10.14
+Pillow==10.4.0
+
+# NLP / sentiment (local, free)
+vaderSentiment==3.3.2
+nltk==3.9.1
+
+# Utilities
+python-dotenv==1.0.1
+tqdm==4.66.5
+pydantic==2.9.2
